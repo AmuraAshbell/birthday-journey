@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0407">
+  <!-- EDIT THE BROWSER TAB TITLE HERE -->
+  <title>A Birthday Story Written For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient particles / hearts (drawn by js/script.js) -->
+  <canvas id="fx"></canvas>
+  <!-- Film grain -->
+  <div class="grain"></div>
+
+  <!-- 1. CINEMATIC INTRO -->
+  <section id="intro">
+    <p id="introLine"></p>
+    <div id="introBtns" class="hidden">
+      <button class="btn" id="beginMusic">Begin With Music 🎵</button>
+      <button class="link" id="beginSilent">or continue without music</button>
+    </div>
+  </section>
+
+  <!-- 2. THE BOOK -->
+  <main id="stage" class="hidden">
+    <p class="eyebrow">A Birthday Story Written For You ❤️</p>
+    <div id="bookWrap">
+      <div id="bookGlow"></div>
+      <div id="book" aria-label="Interactive memory book"></div>
+    </div>
+    <p id="hint">Tap the book to begin your journey.</p>
+    <nav id="nav" class="hidden">
+      <button id="prev" aria-label="Previous page">← Back</button>
+      <span id="pageNo"></span>
+      <button id="next">Turn the page →</button>
+    </nav>
+  </main>
+
+  <!-- 3. FINAL CINEMATIC MOMENT -->
+  <section id="finale" class="hidden">
+    <p class="f1"></p><p class="f2"></p><p class="f3"></p>
+    <p class="fsmall"></p>
+    <button class="link" id="reopen">open the book again</button>
+  </section>
+
+  <!-- Overlay used for memories, timeline, letter and surprise -->
+  <div id="overlay" class="hidden">
+    <button id="overlayClose" aria-label="Close">✕</button>
+    <div id="overlayBody"></div>
+  </div>
+
+  <!-- Music player -->
+  <div id="player" class="hidden">
+    <button id="playBtn" aria-label="Play or pause music">♪</button>
+    <input id="vol" type="range" min="0" max="1" step="0.05" value="0.6" aria-label="Volume">
+    <span id="musicNote"></span>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
